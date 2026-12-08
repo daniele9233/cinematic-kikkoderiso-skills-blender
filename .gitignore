@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.blend*
+*.glb
+node_modules/
+out/
+renders/
+.env
+.DS_Store
+.agents/
+.claude/
+.opencode/

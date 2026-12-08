@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cinematic Kikkoderiso Blender"
+  short_description: "Build and review cinematic Blender environments"
+  default_prompt: "Use $cinematic-kikkoderiso-skills-blender to build and render an early morning botanical glasshouse."
